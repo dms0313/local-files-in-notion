@@ -72,3 +72,9 @@ export default defineConfig([
 ])
 ```
 # local-files-in-notion
+
+## Quick start
+
+```bash
+./run.sh
+```
